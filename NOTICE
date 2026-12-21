@@ -1,0 +1,15 @@
+Stackweaver CLI
+Copyright (c) 2026 VH & Co BV
+
+This product is licensed under Apache License 2.0 (see LICENSE).
+
+It includes source files from the Stackweaver project that carry the
+Business Source License 1.1 header with an Additional Use Grant restricting
+managed-SaaS resale: the client dispatcher (backend/internal/apiclient) and
+the command line packages (backend/internal/cli). It does not link
+github.com/michielvha/stackweaver/core.
+
+When you run or distribute this product as a built binary, the BSL
+Additional Use Grant applies to the assembled artefact.
+Refer to https://github.com/vhco-pro/stackweaver-frontend/security/policy for
+the full upstream licence text.
